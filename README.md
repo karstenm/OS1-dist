@@ -27,7 +27,8 @@ and how it learns, is yours.
   itself, from incoming events and schedules.
 - **Deep memory.** An event log is the single source of truth. Memory,
   commitments, goals and people are derived from it, explainable and
-  forgettable.
+  forgettable. Search combines keywords in Dutch and English with local
+  embeddings that never leave your Mac.
 - **Self-learning.** A learned model of you and a nightly dreaming cycle that
   reflects and improves, guarded by a held-out evaluation.
 - **Spaces.** Separate contexts, such as work and private, each with its own
@@ -38,14 +39,22 @@ and how it learns, is yours.
   allowlist and your approval. It never sends as you; spending needs a
   passkey.
 - **A character.** One assistant with her own name and voice, in the Console,
-  on WhatsApp and through MCP in Claude and Codex.
+  on her own channel (Telegram or WhatsApp) and through MCP in Claude and
+  Codex.
+- **Works from your phone.** Message her; she answers at once, tells you what
+  she is doing while she works, and asks your yes before any action.
+- **Clean to run.** It installs from one app, updates itself with a backup and
+  rollback, and removes itself completely when you ask.
 
 ## Requirements
 
 - A Mac with Apple Silicon (M1 or later), macOS 13 Ventura or later
 - A Claude subscription with Claude Code, or a ChatGPT subscription with Codex
-- For WhatsApp: a number of her own (a prepaid SIM with WhatsApp Business on
-  a phone). Never use your own number.
+- Her channel, one of:
+  - **Telegram** (recommended): a bot you make in a minute with BotFather. No
+    phone number needed.
+  - **WhatsApp:** a number of her own (a prepaid SIM with WhatsApp Business on
+    a phone). Never use your own number.
 - An invitation to use OS1
 
 ## Install
@@ -66,6 +75,15 @@ OS1 updates itself. The app and Core check this repository for a new
 version, verify its signature, and ask you before they install it. If an
 update of Core fails, it rolls back to the version you had, and your data
 stays where it is. Published releases are immutable.
+
+## Remove
+
+Open **Settings → Remove OS1** and confirm with your passkey. OS1 can export
+your data first, revokes its sign-ins, stops its services and removes
+everything it installed. If the app no longer opens its Console, use **OS1 →
+Remove OS1…** in the menu bar; it asks for Touch ID or your Mac password. The
+app then moves itself to the Trash and lists what is left for you to do, such
+as unlinking her device in WhatsApp.
 
 ## Verify a download
 
